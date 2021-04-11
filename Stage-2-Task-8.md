@@ -1,0 +1,1 @@
+![](https://github.com/normangalt/MakeUpCheckUp/blob/main/stage_2_8.png?raw=true)
