@@ -31,4 +31,4 @@
 > Check_ingredient: Функція, що приймає запис у базі даних та аналізуючи його заповнює атрибути у класі.
 
 ## Діаграма до класів Cream та Ingredient:
-
+![](https://github.com/normangalt/MakeUpCheckUp/blob/main/Cream_Ingredient_diagram.jpeg)
