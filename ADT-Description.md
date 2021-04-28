@@ -14,7 +14,7 @@
 
 > Callculate_damage_rate: Ця функція обраховує шкідливість даного засобу, аналізуючи його інгредієнти та їх Damage_rate.
 
-----
+-----
 
 # Ingredient
 
@@ -34,6 +34,8 @@
 
 ## Діаграма до класів Cream та Ingredient:
 ![](https://github.com/normangalt/MakeUpCheckUp/blob/main/Cream_Ingredient_diagram.jpeg)
+
+-----
 
 # Cream
 
