@@ -35,4 +35,4 @@
 
 
 ## Діаграма до класів DataSet та SummarizedData
-![](etap.jpg)
+![](https://github.com/normangalt/MakeUpCheckUp/blob/b0e159de947d1fe692d39a4f1ff4adf7bdde79df/etap.jpg)
