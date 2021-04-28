@@ -32,3 +32,7 @@
 
 ## Діаграма до класів Cream та Ingredient:
 ![](https://github.com/normangalt/MakeUpCheckUp/blob/main/Cream_Ingredient_diagram.jpeg)
+
+
+## Діаграма до класів DataSet та SummarizedData
+![](etap.jpg)
