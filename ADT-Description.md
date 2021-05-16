@@ -58,4 +58,5 @@
 -----
 
 ## Діаграма до класу DataframeDataset
-![](https://github.com/normangalt/MakeUpCheckUp/blob/b0e159de947d1fe692d39a4f1ff4adf7bdde79df/etap.jpg)
+![]
+(https://github.com/normangalt/MakeUpCheckUp/blob/6fd20cbee9444a05cdd67f897fa7de670ebbc87f/dataset_adt.png)
