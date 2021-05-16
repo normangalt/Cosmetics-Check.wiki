@@ -31,7 +31,7 @@
 :Дані про інгредієнти:
 :Findings*, conclusion by CIR expert panel
 
-*Findings
+Findings*
 :S - safe in the present practices of use and concentration 
 :SQ - safe for use in cosmetics, with qualifications 
 :I - the available data are insufficient to support
