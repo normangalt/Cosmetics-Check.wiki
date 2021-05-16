@@ -2,51 +2,39 @@
 ----
 Використовуючи Google Vision API програма отримує RepeatedComposite об'єкт клієнтської бібліотеки GV. 
 ----
-:У ньому містяться екземпляри EntityAnnotation об'Єкту, з яких програма отримує текст, 'зчитаний' із надісланого зораження. Екземпляри містять атрибут 'description', у якому міститься безпосередньо текст, bounding_poly - кординати многокутника, у якому був знайдений цей текст (у проекті атрибут не використовується).
+:У ньому містяться екземпляри EntityAnnotation об'єкту, з яких програма отримує текст, 'зчитаний' із надісланого зображення. Екземпляри містять атрибут 'description', у якому міститься безпосередньо текст, bounding_poly - кординати многокутника, у якому був знайдений цей текст (у проекті атрибут не використовується).
 Сам об'єкт також має атрибут description, з якого можна отримати увесь текст.
 ----
 
 Програма буде використовувати декілька баз даних.
-Усі подані нище бази даних мають формат csv.
+
+Бази даних взяті з Огляду косметичних інгредієнтів (CIR), який вивчає окремі хімічні сполуки, які використовуються в косметичних продуктах. CIR в значній мірі покладається на Міжнародну номенклатуру косметичних інгредієнтів (INCI) при визначенні інгредієнтів, що підлягають оцінці.
+
+Огляд косметичних інгредієнтів був заснований у 1976 році галузевою торговою асоціацією (тоді Асоціацією косметики, туалетно-косметичних засобів та ароматів, нині Радою з питань особистої гігієни) за підтримки Американської адміністрації з питань харчових продуктів та медикаментів та Федерації споживачів Америки.
+
+Усі деталі на сайті: https://cir-safety.org/about
+
+Усі подані нище бази даних мали формат pdf, який потім було збережено у форматі .xslx.
 ----
-=== 1. База даних про косметичні інгредієнти (Cosing) - Список речовин, заборонених у косметичних продуктах  (Доступ отримано з відкритих даних Європейського Союзу.) ===
-:Перелік речовин, заборонених у косметичних продуктах, з Додатку II Регламенту (ЄС) № 1223/2009 Європейського Парламенту та Ради зі змінами.
-:Список містить ідентифікацію речовини (хімічна назва / ІНН, номер CAS та номер ЄС) кожної забороненої речовини.
+=== 1. База даних про косметичні інгредієнти Prohibited/Restricted by FDA з Cosmetic Ingedient review -- Список речовин, заборонених у косметичних продуктах (Доступ отримано з відкритих даних CIR.) ===
 
-==== 1.1 List of UV filters allowed in cosmetic products ====
-:Структура: список інгредієнтів з інформацією про них у колонках. 
-:Дані про інгредієнти:
-:Reference number, Substance identification (Chemical name / INN / XAN, Name of Common Ingredients Glossary, CAS Number, EC Number), Conditions ("Product Type, body parts", "Maximum concentration in ready for use preparation", Other), Wording of conditions of use and warnings, Regulation, Regulated By, Other Directives/Regulations, SCCS opinions, Chemical/IUPAC Name, Identified INGREDIENTS or substances e.g., CMR, Update date
-Програма буде працювати з назвами дозволених хімікатів та назвами їх похідних, формулювання умов використання та попереджень.
+==== База даних Prohibited/Restricted by FDA містить: ====
+:Перелік речовин, заборонених у косметичних продуктах.
+:Список містить хімічну назву кожної забороненої речовини.
 
-==== 1.2 List of colorants allowed in cosmetic products ====
-:Структура: список інгредієнтів з інформацією про них у колонках. 
-:Дані про інгредієнти:
-:Reference number, Substance identification (Chemical name, Colour index Number / Name of Common Ingredients Glossary, CAS Number,EC Number,"Colour"), Conditions ("Product Type, body parts", Maximum concentration in ready for use preparation, Other), Wording of conditions of use and warnings, Regulation, Regulated By, Other Directives/Regulations, SCCS opinions, Chemical/IUPAC Name, Identified INGREDIENTS or substances e.g., CMR, Update date
-Програма буде працювати з назвами дозволених хімікатів та назвами їх похідних, формулювання умов використання та попереджень.
-
-==== 1.3 List of preservatives allowed in cosmetic products ====
-:Структура: список інгредієнтів з інформацією про них у колонках. 
-:Дані про інгредієнти:
-:Reference number, Substance identification (Chemical name / INN,Name of Common Ingredients Glossary,CAS Number,EC Number), Conditions("Product Type, body parts","Maximum concentration in ready for use preparation",Other),Wording of conditions of use and warnings,Regulation,Regulated By,Other Directives/Regulations,SCCS opinions,Chemical/IUPAC Name, Identified INGREDIENTS or substances e.g.,CMR,Update date
-Програма буде працювати з назвами дозволених хімікатів та назвами їх похідних, формулювання умов використання та попереджень.
-
-==== 1.4  List of substances prohibited in cosmetic products ====
-:Структура: список інгредієнтів з інформацією про них у колонках. 
-:Дані про інгредієнти:
-:Reference number, Substance identification (Chemical name / INN CAS Number EC Number Update Date)
-Програма буде працювати з назвами заборонених хімікатів.
-
-==== 1.5 List of substances which cosmetic products must not contain except subject to the restrictions laid down ====
-:Структура: список інгредієнтів з інформацією про них у колонках. 
-:Дані про інгредієнти:
-:Reference number, Substance identification (Chemical name / INN,Name of Common Ingredients Glossary,CAS Number,EC Number), Restrictions ("Product Type, body parts",Maximum concentration in ready for use preparation,Other), Wording of conditions of use and warnings, Regulation, Regulated By, Other Directives/Regulations, SCCS opinions, Chemical/IUPAC Name, Identified INGREDIENTS or substances e.g.,CMR, Update date
-Програма буде працювати з назвами небажаних хімікатів та назвами їх похідних, формулювання умов використання та попереджень.
 ----
-=== 2. California Safe Cosmetics Program Product Database ===
-Програма безпечної косметики Каліфорнії (CSCP) збирає дані від компаній, що виробляють косметику, про будь-які косметичні засоби, що містять інгредієнти, які, як відомо, можуть спричинити рак, вроджені вади або іншу репродуктивну шкоду. 
+
+=== 2. База даних про косметичні інгредієнти Safe with Qualifications з Cosmetic Ingedient review -- список речовин, дозволених з обмеженнями у косметичних продуктах (Доступ отримано з відкритих даних CIR.) ===
+
+==== База даних Safe with Qualifications містить: ====
 :Структура: список інгредієнтів з інформацією про них у колонках. 
 :Дані про інгредієнти:
-:Company, Brand, Product Name, Variant,Ingredient Name, Function, Unit of Measure, Concentration, UPC
-Програма буде працювати з назвами заборонених хімікатів.
+:Findings*, conclusion by CIR expert panel
+
+*Findings
+S - safe in the present practices of use and concentration SQ - safe for use in cosmetics, with qualifications I - the available data are insufficient to support
+safety Z - the available data are insufficient to support safety, but the
+ingredient is not used U - the ingredient is unsafe for use in cosmetics UNS - ingredients for which the data are insufficient and their use in cosmetics is not
+supported
+
 
