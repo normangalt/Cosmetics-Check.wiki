@@ -16,9 +16,9 @@
 
 -----
 
-# Ingredient
+# Knot
 
-Клас Ingredient має три атрибути та одну функцію. Він призначений для представлення інгредієнту що входить до складу певного засобу.
+Клас Knot має два атрибути та 4 функції.
 
 ## Атрибути:
 
@@ -33,6 +33,7 @@
 > Check_ingredient: Функція, що приймає запис у базі даних та аналізуючи його заповнює атрибути у класі.
 
 ## Діаграма до класів Cream та Ingredient:
+![](https://github.com/normangalt/MakeUpCheckUp/blob/ca43ab312107ec403f1523331baa1ed9cdb13e43/adt_diagrams.png)
 ![](https://github.com/normangalt/MakeUpCheckUp/blob/main/Cream_Ingredient_diagram.jpeg)
 
 -----
