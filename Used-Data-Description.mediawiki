@@ -32,14 +32,14 @@
 :Findings*, conclusion by CIR expert panel
 
 *Findings
-S - safe in the present practices of use and concentration 
-SQ - safe for use in cosmetics, with qualifications 
-I - the available data are insufficient to support
+:S - safe in the present practices of use and concentration 
+:SQ - safe for use in cosmetics, with qualifications 
+:I - the available data are insufficient to support
 safety 
-Z - the available data are insufficient to support safety, but the
+:Z - the available data are insufficient to support safety, but the
 ingredient is not used 
-U - the ingredient is unsafe for use in cosmetics 
-UNS - ingredients for which the data are insufficient and their use in cosmetics is not
+:U - the ingredient is unsafe for use in cosmetics 
+:UNS - ingredients for which the data are insufficient and their use in cosmetics is not
 supported
 
 
