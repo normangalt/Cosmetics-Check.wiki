@@ -20,12 +20,12 @@
 
 # Етап 4
 
-*[Реалізація ADT](https://github.com/normangalt/Cosmetics-Check/blob/main/vision_api.py)
-*[Реалізація Структури даних](https://github.com/normangalt/Cosmetics-Check/blob/main/dataset_ADT.py)
-*[Накопичен дані](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/collected_data.txt)
-*[Модуль для дослідження]()
-*[README](https://github.com/normangalt/Cosmetics-Check/blob/main/README.md)
-*[Результати експериментів]()
+* [Реалізація ADT](https://github.com/normangalt/Cosmetics-Check/blob/main/vision_api.py)
+* [Реалізація Структури даних](https://github.com/normangalt/Cosmetics-Check/blob/main/dataset_ADT.py)
+* [Накопичен дані](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/collected_data.txt)
+* [Модуль для дослідження]()
+* [README](https://github.com/normangalt/Cosmetics-Check/blob/main/README.md)
+* [Результати експериментів]()
 
 # Етап 5
 
