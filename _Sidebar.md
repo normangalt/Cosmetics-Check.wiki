@@ -11,8 +11,12 @@
 * [Структури данних Python](https://github.com/normangalt/Cosmetics-Check/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8-%D0%B4%D0%B0%D0%BD%D0%B8%D1%85-Python-(%D0%B5%D1%82%D0%B0%D0%BF-2-%D0%BF%D1%83%D0%BD%D0%BA%D1%82-8))
 
 # Етап 3
-* [Опис ADT](https://github.com/normangalt/Cosmetics-Check/wiki/ADT-Description)
-
+* [Опис ADT](https://github.com/normangalt/Cosmetics-Check/wiki/%D0%9E%D0%BF%D0%B8%D1%81-ADT-(%D0%B5%D1%82%D0%B0%D0%BF-3-%D0%BF%D1%83%D0%BD%D0%BA%D1%82-3))
+* [Приклад роботи ADT](https://github.com/normangalt/Cosmetics-Check/tree/main/Tests/GC_TEST)
+* [Діаграми класів]
+** [Діаграма ADT Документ](https://github.com/normangalt/Cosmetics-Check/wiki/%D0%9E%D0%BF%D0%B8%D1%81-ADT-(%D0%B5%D1%82%D0%B0%D0%BF-3-%D0%BF%D1%83%D0%BD%D0%BA%D1%82-3))
+** [Діаграма ADT 1](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/Diagrams/adt_diagrams.png)
+** [Діаграма ADT 2](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/Diagrams/dataset_adt.png)
 # Етап 4
 
 *
