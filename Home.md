@@ -1,1 +1,1 @@
-Cosmetics-Check Bot Wiki
+# Cosmetics-Check Bot Wiki
