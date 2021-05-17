@@ -26,4 +26,4 @@
 *
 *
 *
-*[Final Results Brovchenko](https://github.com/normangalt/Cosmetics-Check/wiki/Final-Results-Brovchenko)
+* [Final Results Brovchenko](https://github.com/normangalt/Cosmetics-Check/wiki/Final-Results-Brovchenko)
