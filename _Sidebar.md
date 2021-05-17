@@ -6,7 +6,7 @@
 
 # Етап 2
 * [Функціональні та нефункціональні вимоги сервісу](https://github.com/normangalt/Cosmetics-Check/wiki/Functional-an-non-functional-requirements)
-* [Вхідні дані програми](https://github.com/normangalt/Cosmetics-Check/wiki/Used-Data-Description)
+* [Вхідні дані програми ](https://github.com/normangalt/Cosmetics-Check/wiki/Used-Data-Description)
 * [Необхідне програмне забезпечення](https://github.com/normangalt/Cosmetics-Check/wiki/Software-%232)
 * [Структури данних Python](https://github.com/normangalt/Cosmetics-Check/wiki/Stage-2-Task-8)
 
