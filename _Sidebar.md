@@ -29,8 +29,10 @@
 
 # Етап 5
 
-*
-*
-*
-*
+* [Тести](https://github.com/normangalt/Cosmetics-Check/tree/main/Tests)
+* [Аналіз результатів]()
+* [Документація](https://github.com/normangalt/Cosmetics-Check/tree/main/docs/html)
+* [Відео]()
+* [Презентація]()
+* [Висновки](https://github.com/normangalt/Cosmetics-Check/tree/main/conclusions)
 * [Final Results Brovchenko](https://github.com/normangalt/Cosmetics-Check/wiki/Final-Results-Brovchenko)
