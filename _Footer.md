@@ -25,7 +25,7 @@
 * [Накопичен дані](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/collected_data.txt)
 * [Модуль для дослідження](https://github.com/normangalt/Cosmetics-Check/blob/main/modules/bot_interface.py)
 * [README](https://github.com/normangalt/Cosmetics-Check/blob/main/.github/README.md)
-* [Результати експериментів]()
+* [Результати експериментів](https://github.com/normangalt/Cosmetics-Check/blob/main/reports/%D0%94%D0%BE%D1%81%D0%BB%D1%96%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%20Cosmetics-Check%20Bot.pdf)
 
 # Етап 5
 
