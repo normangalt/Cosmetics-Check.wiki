@@ -23,7 +23,7 @@
 * [Реалізація ADT](https://github.com/normangalt/Cosmetics-Check/blob/main/modules/adt/vision_api.py)
 * [Реалізація Структури даних](https://github.com/normangalt/Cosmetics-Check/blob/main/modules/adt/dataset_ADT.py)
 * [Накопичен дані](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/collected_data.txt)
-* [Модуль для дослідження]()
+* [Модуль для дослідження](https://github.com/normangalt/Cosmetics-Check/blob/main/modules/bot_interface.py)
 * [README](https://github.com/normangalt/Cosmetics-Check/blob/main/.github/README.md)
 * [Результати експериментів]()
 
