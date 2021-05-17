@@ -1,1 +1,1 @@
-Welcome to the MakeUpCheckUp wiki!
+Cosmetics-Check Bot Wiki
