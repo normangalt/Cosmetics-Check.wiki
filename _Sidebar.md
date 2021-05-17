@@ -1,20 +1,17 @@
 # Етап 1
-* Завдання 1
-* Проблема
-* APi - функціональні можливості
-* Вимога системи
-* Організація роботи
+* [Проблема](https://github.com/normangalt/Cosmetics-Check/wiki/About)
+* [APi - функціональні можливості](https://github.com/normangalt/Cosmetics-Check/wiki/Software)
+* [Вимога системи](https://github.com/normangalt/Cosmetics-Check/wiki/System-Requirements)
+* [Організація роботи](https://github.com/normangalt/Cosmetics-Check/wiki/Work-Organiation)
 
 # Етап 2
-* Функціональні та нефункціональні вимоги сервісу
-* Вхідні дані програми
-* Необхідне програмне забезпечення
-* Структури данних Python
+* [Функціональні та нефункціональні вимоги сервісу](https://github.com/normangalt/Cosmetics-Check/wiki/Functional-an-non-functional-requirements)
+* [Вхідні дані програми](https://github.com/normangalt/Cosmetics-Check/wiki/Used-Data-Description)
+* [Необхідне програмне забезпечення](https://github.com/normangalt/Cosmetics-Check/wiki/Software-%232)
+* [Структури данних Python](https://github.com/normangalt/Cosmetics-Check/wiki/Stage-2-Task-8)
 
 # Етап 3
-* Опис ADT
-* Діаграма класів
-* Діграма ADT
+* [Опис ADT](https://github.com/normangalt/Cosmetics-Check/wiki/ADT-Description)
 
 # Етап 4
 
