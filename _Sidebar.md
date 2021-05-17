@@ -26,4 +26,4 @@
 *
 *
 *
-*
+*[Опис ADT](https://github.com/normangalt/Cosmetics-Check/wiki/ADT-Description)
