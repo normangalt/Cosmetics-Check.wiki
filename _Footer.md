@@ -36,3 +36,5 @@
 * [Презентація]()
 * [Висновки](https://github.com/normangalt/Cosmetics-Check/tree/main/conclusions)
 * [Final Results Brovchenko](https://github.com/normangalt/Cosmetics-Check/wiki/Final-Results-Brovchenko)
+
+-------------------------------------------------------------------------------------------------------------
