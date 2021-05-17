@@ -1,1 +1,1 @@
-[](Reports/Diagrams/stage_2_8.png)
+[](https://github.com/normangalt/Cosmetics-Check/blob/5824f611a72e7dac79fc696d0f917465a1a3a22c/Reports/Diagrams/stage_2_8.png)
