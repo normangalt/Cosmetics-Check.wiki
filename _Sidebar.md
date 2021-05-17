@@ -24,7 +24,7 @@
 * [Реалізація Структури даних](https://github.com/normangalt/Cosmetics-Check/blob/main/dataset_ADT.py)
 * [Накопичен дані](https://github.com/normangalt/Cosmetics-Check/blob/main/Reports/collected_data.txt)
 * [Модуль для дослідження]()
-* [README](https://github.com/normangalt/Cosmetics-Check/blob/main/README.md)
+* [README](https://github.com/normangalt/Cosmetics-Check/blob/main/.github/README.md)
 * [Результати експериментів]()
 
 # Етап 5
